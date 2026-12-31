@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kelly Estefania//Mis XV//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kelly-estefania-xv-20270220T220000Z@invitacion.local
+DTSTAMP:20261229T180000Z
+DTSTART:20270220T220000Z
+SUMMARY:Mis XV Años · Kelly Estefanía
+LOCATION:Parroquia de San Francisco Atexcatzinco\, Tlaxcala\, México
+GEO:19.46823945;-98.14623503
+DESCRIPTION:Misa a las 4:00 p. m. (hora de Tlaxcala).\nRecepción en el Au
+ ditorio de San Francisco Atexcatzinco al terminar la misa. Vestimenta for
+ mal. Rojo Reservado.\n
+ Iglesia: https://www.google.com/maps?q=19.46823945%2C-98.14623503\n
+ Auditorio: https://www.google.com/maps?q=19.469535%2C-98.147842
+END:VEVENT
+END:VCALENDAR
+

@@ -1,0 +1,16 @@
+# Opción de prueba. Para evitar la suspensión por inactividad, consulta la guía.
+services:
+  - type: web
+    name: xv-kelly-estefania
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: SHEETS_URL
+        sync: false
+      - key: SHEETS_TOKEN
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
